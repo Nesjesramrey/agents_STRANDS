@@ -1,0 +1,140 @@
+default_agent: due_diligence_orchestrator
+agents:
+  Legal:
+    name: Legal
+    entrypoint: "C:/Users/N\xE9stor Ram\xEDrez/deploy_agents/agent_2.py"
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: "C:\\Users\\N\xE9stor Ram\xEDrez\\deploy_agents"
+    aws:
+      execution_role: arn:aws:iam::460572858036:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-4787eaf7c9
+      execution_role_auto_create: false
+      account: '460572858036'
+      region: us-east-1
+      ecr_repository: 460572858036.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-legal
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: Legal-wkZaIM3WB9
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:460572858036:runtime/Legal-wkZaIM3WB9
+      agent_session_id: null
+    codebuild:
+      project_name: bedrock-agentcore-legal-builder
+      execution_role: arn:aws:iam::460572858036:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-4787eaf7c9
+      source_bucket: bedrock-agentcore-codebuild-sources-460572858036-us-east-1
+    memory:
+      mode: STM_ONLY
+      memory_id: null
+      memory_arn: null
+      memory_name: Legal_memory
+      event_expiry_days: 30
+      first_invoke_memory_check_done: false
+      was_created_by_toolkit: false
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+  Reputacional:
+    name: Reputacional
+    entrypoint: "C:/Users/N\xE9stor Ram\xEDrez/deploy_agents/agent_3.py"
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: "C:\\Users\\N\xE9stor Ram\xEDrez\\deploy_agents"
+    aws:
+      execution_role: arn:aws:iam::460572858036:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-1a4dbfde55
+      execution_role_auto_create: false
+      account: '460572858036'
+      region: us-east-1
+      ecr_repository: 460572858036.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-reputacional
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: Reputacional-y30AKyH3k1
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:460572858036:runtime/Reputacional-y30AKyH3k1
+      agent_session_id: null
+    codebuild:
+      project_name: bedrock-agentcore-reputacional-builder
+      execution_role: arn:aws:iam::460572858036:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-1a4dbfde55
+      source_bucket: bedrock-agentcore-codebuild-sources-460572858036-us-east-1
+    memory:
+      mode: STM_ONLY
+      memory_id: Reputacional_mem-3M42g690uF
+      memory_arn: arn:aws:bedrock-agentcore:us-east-1:460572858036:memory/Reputacional_mem-3M42g690uF
+      memory_name: Reputacional_mem
+      event_expiry_days: 30
+      first_invoke_memory_check_done: true
+      was_created_by_toolkit: false
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+  Cumplimiento:
+    name: Cumplimiento
+    entrypoint: "C:/Users/N\xE9stor Ram\xEDrez/deploy_agents/agent_4.py"
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: "C:\\Users\\N\xE9stor Ram\xEDrez\\deploy_agents"
+    aws:
+      execution_role: arn:aws:iam::460572858036:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-4dde6f69b3
+      execution_role_auto_create: false
+      account: '460572858036'
+      region: us-east-1
+      ecr_repository: 460572858036.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-cumplimiento
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: Cumplimiento-xG1LmsGJIk
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:460572858036:runtime/Cumplimiento-xG1LmsGJIk
+      agent_session_id: null
+    codebuild:
+      project_name: bedrock-agentcore-cumplimiento-builder
+      execution_role: arn:aws:iam::460572858036:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-4dde6f69b3
+      source_bucket: bedrock-agentcore-codebuild-sources-460572858036-us-east-1
+    memory:
+      mode: STM_ONLY
+      memory_id: Cumplimiento_mem-hD6aUYFBtI
+      memory_arn: arn:aws:bedrock-agentcore:us-east-1:460572858036:memory/Cumplimiento_mem-hD6aUYFBtI
+      memory_name: Cumplimiento_mem
+      event_expiry_days: 30
+      first_invoke_memory_check_done: true
+      was_created_by_toolkit: false
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null

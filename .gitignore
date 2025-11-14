@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Bedrock AgentCore
+.bedrock_agentcore/
+.dockerignore
+
+# PDFs y archivos de salida
+*.pdf
+*.txt
+!requirements.txt
+
+# Kiro
+.kiro/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
